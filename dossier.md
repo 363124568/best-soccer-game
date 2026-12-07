@@ -6,15 +6,22 @@ Blue team (you) vs Red team (CPU), 6v6 on a striped grass pitch with two goals w
 a ball, a live scoreboard and a match clock. The match always ends with a result.
 
 ## How to play
-- Move: WASD / arrow keys
-- Shoot: Space (hold to charge)
-- Pass / tackle: J
-- Sprint: Shift
-- Switch player: Q
-- Mobile: virtual joystick + pass/shoot buttons
+- Player 1: WASD to move, Space to shoot (hold to charge), J pass/tackle,
+  K slide tackle, Q switch player
+- Player 2 (local 2P mode): arrow keys to move, Enter to shoot,
+  Numpad 0 / Right Shift pass/tackle, Numpad 1 slide tackle
+- All keys are remappable from the "Controls" settings on the main menu
+  (saved on the device); there is no sprint — all players move at normal speed
+- Mobile: virtual joystick + PASS / SHOOT buttons
 
 ## Features
-- Difficulty select (Easy / Medium / Hard) and match length (1 / 2 / 3 minutes)
+- Single player vs CPU or local 2-player versus on the same screen
+- 8 selectable teams (Blue Falcons, Red Wolves, Green Snakes, Golden Eagles,
+  Purple Lightning, Orange Flames, Silver Sharks, Obsidian Knights), each with
+  its own colours, kit pattern and speed/power/defence ratings; players wear
+  their team kit with shirt numbers
+- Larger pitch (1280×820), difficulty select (Easy / Medium / Hard) and
+  match length (1 / 2 / 3 minutes)
 - Kick-off countdown, goal celebrations, throw-ins / corners / goal kicks
 - CPU AI that dribbles, passes, shoots and presses; goalkeeper saves
 - Pause menu; full-time whistle with final score and stats
